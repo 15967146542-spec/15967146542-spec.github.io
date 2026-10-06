@@ -90,18 +90,18 @@
       <!-- 项目二：笔记管理系统 -->
       <article class="project reveal">
         <div class="head">
-          <h3>笔记管理系统</h3>
-          <span class="tag">个人项目</span>
-          <span class="tag gold">开发中 · 10 月中旬完成</span>
-          <span class="tag muted">2026.09 起</span>
+          <h3>校园实验室综合管理平台</h3>
+          <span class="tag">个人项目 · 主力</span>
+          <span class="tag gold">核心功能已完成</span>
+          <span class="tag muted">2026.10</span>
         </div>
         <p class="desc">
-          面向 Java 后端岗位的实战项目：多用户笔记的增删改查、分页与条件搜索，配套登录认证与统一异常处理，按企业开发流程推进（先契约、后实现、全程测试）。
+          为学院实验室开发的信息管理系统：管理<b>实验室、指导教师（含教育经历）、科研课题组及成员</b>，提供数据统计与登录认证，替代原有 Excel 台账。前后端分离，统一 RESTful 风格与统一响应格式，<b>30+ 接口、5 张业务表 + 1 张日志表</b>。
         </p>
         <ul class="progress-list">
-          <li><span class="dot done"></span><span><b>已完成</b>：Spring Boot 3 + MyBatis + MySQL 工程搭建、笔记 CRUD、分页与条件查询、事务管理</span></li>
-          <li><span class="dot doing"></span><span><b>进行中</b>：JWT 登录认证、@RestControllerAdvice 全局异常、AOP 接口日志</span></li>
-          <li><span class="dot next"></span><span><b>下一步</b>：契约测试、规则镜像单测（JUnit 20 项）、部署上线</span></li>
+          <li><span class="dot done"></span><span><b>已完成</b>：四大业务模块 + 数据统计——PageHelper 条件分页、动态 SQL（if/where/set/foreach）、resultMap 一对多封装教育经历、跨表事务（rollbackFor）</span></li>
+          <li><span class="dot done"></span><span><b>已完成</b>：JWT 无状态认证（12h HS256 + 拦截器统一校验）、AOP 操作日志切面（操作人/入参/返回值/耗时落库，业务零侵入）、@Validated 参数校验 + 全局异常统一响应</span></li>
+          <li><span class="dot doing"></span><span><b>进行中</b>：Redis 缓存实验室列表（@Cacheable/@CacheEvict，读多写少热点数据）</span></li>
         </ul>
         <svg viewBox="0 0 860 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;margin-top:10px;" role="img" aria-label="后端架构：浏览器到 MySQL 的分层链路，JWT 拦截器与 AOP 日志环绕，全局异常兜底">
           <defs>
@@ -122,8 +122,12 @@
             <line x1="772" y1="75" x2="806" y2="75" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#ar)"/>
           </g>
         </svg>
+        <div class="links">
+          <a class="btn ghost" href="https://github.com/15967146542-spec/campus-lab-management" target="_blank" rel="noopener">GitHub 源码</a>
+          <a class="btn ghost" href="https://github.com/15967146542-spec/campus-lab-management/blob/main/%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E.md" target="_blank" rel="noopener">接口文档（30+ 接口）</a>
+        </div>
         <div class="tech-row">
-          <span class="tech">Java</span><span class="tech">Spring Boot 3</span><span class="tech">MyBatis</span><span class="tech">MySQL</span><span class="tech">JWT</span><span class="tech">JUnit 5</span>
+          <span class="tech">Java</span><span class="tech">Spring Boot 4</span><span class="tech">MyBatis</span><span class="tech">MySQL</span><span class="tech">JWT</span><span class="tech">Spring AOP</span><span class="tech">PageHelper</span><span class="tech">Redis（进行中）</span>
         </div>
       </article>
 
