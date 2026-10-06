@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>张宏瑜 · Java 后端 | 个人作品集</title>
+  <meta name="description" content="张宏瑜的个人作品集：Java 后端实习求职中。学林街之狼（校园模拟投资与评教平台）、笔记管理系统（Spring Boot + MyBatis + MySQL）等项目。" />
+  <meta name="theme-color" content="#030712" />
+  <meta property="og:title" content="张宏瑜 · Java 后端 | 个人作品集" />
+  <meta property="og:description" content="Java 后端实习求职中 · 两个真实项目：学林街之狼（已上线）与笔记管理系统（开发中）" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="logo" href="#top">张宏瑜<b>.</b>作品集</a>
+    <div class="links">
+      <a href="#projects">项目</a>
+      <a href="#skills">技能</a>
+      <a href="#education">教育</a>
+      <a class="gh" href="https://github.com/15967146542-spec" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="badge">Java 后端实习 · 求职中（2026 秋招季）</div>
+    <h1>张宏瑜<span>.</span></h1>
+    <p class="sub">
+      杭州电子科技大学在读，正在系统学习 Java 后端（Spring Boot / MyBatis / MySQL）。<br />
+      相信「跑起来的代码才算数」——下面是两个可以点开验证的项目。
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">查看项目 ↓</a>
+      <a class="btn ghost" href="https://github.com/15967146542-spec" target="_blank" rel="noopener">GitHub 主页</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2</b><span>真实项目（1 个已上线）</span></div>
+      <div class="stat"><b>20</b><span>项边界单元测试全绿</span></div>
+      <div class="stat"><b>874→21KB</b><span>首屏主包体积优化</span></div>
+      <div class="stat"><b>1627</b><span>个标的可在线体验</span></div>
+    </div>
+  </header>
+
+  <!-- ============ 项目 ============ -->
+  <section class="block alt" id="projects">
+    <div class="inner">
+      <h2 class="section-title">项目</h2>
+      <p class="section-desc">每个项目都有可运行、可验证的产物；团队项目注明我的实际分工，个人项目如实标注进度。</p>
+
+      <!-- 项目一：学林街之狼 -->
+      <article class="project reveal">
+        <div class="head">
+          <h3>「学林街之狼」校园评教与模拟投资激励平台</h3>
+          <span class="tag">5 人团队 · 组长</span>
+          <span class="tag gold">已上线</span>
+          <span class="tag muted">2026.09 · 6 天 6 个迭代</span>
+        </div>
+        <p class="desc">
+          把课程与教师组织成 <b>1627 个可交易的「标的」</b>：学生签到、匿名评教获得学币，模拟交易含五档盘口、手续费、30% 仓位风控与 T+1 批次交割；管理端负责评价审核（通过/降权/屏蔽）与收盘结算。全部为虚拟积分，仅用于教学互动。
+        </p>
+        <ul class="points">
+          <li>主导需求拆解与集成验收，交付 9 个业务页面、10 条路由、6 个 store 的可运行原型，需求完成度 13/17 逐条留痕</li>
+          <li>主导打包优化：ECharts / Element Plus 按需化 + vendor 拆分，首屏主包 <b>874KB → 21KB</b></li>
+          <li>抽离交易/评教规则为纯函数真源（rules.ts），<b>20 项边界单测</b>（T+1 FIFO 扣减、仓位风控、EMA 评分平滑）作为合流门禁</li>
+          <li>建立「API 契约先行 + 验证记录」协作流程，5 人并行开发按日合流；契约已升级 v1.0，规划 Spring Boot 后端</li>
+        </ul>
+        <div class="shots">
+          <img class="cover" src="./assets/gameplay-loop.webp" alt="学林街之狼玩法闭环图" data-full="./assets/gameplay-loop.webp" />
+          <div class="grid">
+            <img src="./assets/screenshot-market.webp" alt="行情大厅" data-full="./assets/screenshot-market.webp" loading="lazy" />
+            <img src="./assets/screenshot-trade.webp" alt="模拟交易终端" data-full="./assets/screenshot-trade.webp" loading="lazy" />
+            <img src="./assets/screenshot-evaluation.webp" alt="评价中心" data-full="./assets/screenshot-evaluation.webp" loading="lazy" />
+          </div>
+          <div class="hint">点击图片可放大查看</div>
+        </div>
+        <div class="links">
+          <a class="btn primary" href="https://ephver.cn/xuelinjie/market" target="_blank" rel="noopener">线上演示（账号 林予 / 123456）</a>
+          <a class="btn ghost" href="https://github.com/15967146542-spec/xuelinjie-wolf" target="_blank" rel="noopener">GitHub 源码</a>
+        </div>
+        <div class="tech-row">
+          <span class="tech">Vue 3</span><span class="tech">TypeScript</span><span class="tech">Pinia</span><span class="tech">Vue Router</span><span class="tech">Element Plus</span><span class="tech">ECharts</span><span class="tech">Vite</span>
+        </div>
+      </article>
+
+      <!-- 项目二：笔记管理系统 -->
+      <article class="project reveal">
+        <div class="head">
+          <h3>笔记管理系统</h3>
+          <span class="tag">个人项目</span>
+          <span class="tag gold">开发中 · 10 月中旬完成</span>
+          <span class="tag muted">2026.09 起</span>
+        </div>
+        <p class="desc">
+          面向 Java 后端岗位的实战项目：多用户笔记的增删改查、分页与条件搜索，配套登录认证与统一异常处理，按企业开发流程推进（先契约、后实现、全程测试）。
+        </p>
+        <ul class="progress-list">
+          <li><span class="dot done"></span><span><b>已完成</b>：Spring Boot 3 + MyBatis + MySQL 工程搭建、笔记 CRUD、分页与条件查询、事务管理</span></li>
+          <li><span class="dot doing"></span><span><b>进行中</b>：JWT 登录认证、@RestControllerAdvice 全局异常、AOP 接口日志</span></li>
+          <li><span class="dot next"></span><span><b>下一步</b>：契约测试、规则镜像单测（JUnit 20 项）、部署上线</span></li>
+        </ul>
+        <svg viewBox="0 0 860 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;margin-top:10px;" role="img" aria-label="后端架构：浏览器到 MySQL 的分层链路，JWT 拦截器与 AOP 日志环绕，全局异常兜底">
+          <defs>
+            <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/></marker>
+          </defs>
+          <g font-family="inherit" font-size="13" fill="#cbd5e1" text-anchor="middle">
+            <rect x="10"  y="55" width="110" height="40" rx="8" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.25)"/><text x="65"  y="80">浏览器</text>
+            <rect x="170" y="55" width="120" height="40" rx="8" fill="rgba(56,189,248,0.10)" stroke="rgba(56,189,248,0.45)"/><text x="230" y="80">JWT 拦截器</text>
+            <rect x="340" y="55" width="120" height="40" rx="8" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.25)"/><text x="400" y="80">Controller</text>
+            <rect x="510" y="55" width="120" height="40" rx="8" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.25)"/><text x="570" y="80">Service</text>
+            <rect x="680" y="55" width="90"  height="40" rx="8" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.25)"/><text x="725" y="80">Mapper</text>
+            <rect x="810" y="55" width="40"  height="40" rx="8" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.45)"><animate attributeName="opacity" values="1;0.6;1" dur="2.5s" repeatCount="indefinite"/></rect><text x="830" y="80" font-size="11">MySQL</text>
+            <rect x="340" y="108" width="290" height="30" rx="8" fill="rgba(251,191,36,0.07)" stroke="rgba(251,191,36,0.35)"/><text x="485" y="128" font-size="12" fill="#fbbf24">AOP 接口日志 · @RestControllerAdvice 全局异常</text>
+            <line x1="122" y1="75" x2="166" y2="75" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#ar)"/>
+            <line x1="292" y1="75" x2="336" y2="75" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#ar)"/>
+            <line x1="462" y1="75" x2="506" y2="75" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#ar)"/>
+            <line x1="632" y1="75" x2="676" y2="75" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#ar)"/>
+            <line x1="772" y1="75" x2="806" y2="75" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#ar)"/>
+          </g>
+        </svg>
+        <div class="tech-row">
+          <span class="tech">Java</span><span class="tech">Spring Boot 3</span><span class="tech">MyBatis</span><span class="tech">MySQL</span><span class="tech">JWT</span><span class="tech">JUnit 5</span>
+        </div>
+      </article>
+
+      <!-- 项目三：本站 -->
+      <article class="project reveal">
+        <div class="head">
+          <h3>本作品集网站</h3>
+          <span class="tag gold">已上线</span>
+        </div>
+        <p class="desc">
+          纯 HTML / CSS / 原生 JavaScript 手写的单页站点，零框架、零构建、无外部 CDN 依赖，部署于 GitHub Pages——加载 1 秒内完成，源码即本仓库。
+        </p>
+        <div class="links">
+          <a class="btn ghost" href="https://github.com/15967146542-spec/15967146542-spec.github.io" target="_blank" rel="noopener">本站源码</a>
+        </div>
+        <div class="tech-row">
+          <span class="tech">HTML5</span><span class="tech">CSS3</span><span class="tech">原生 JS</span><span class="tech">GitHub Pages</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 技能 ============ -->
+  <section class="block" id="skills">
+    <h2 class="section-title">技能</h2>
+    <p class="section-desc">如实分层：正在系统学习的不写「精通」。</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h4>后端方向（主力）</h4>
+        <div class="lv">系统学习中 · 面试主攻</div>
+        <div class="pills">
+          <span class="tech">Java 基础 / 集合 / 异常</span><span class="tech">Spring Boot 3</span><span class="tech">MyBatis（CRUD / 动态 SQL / 分页）</span><span class="tech">MySQL（索引 / 事务）</span><span class="tech">JWT 认证</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>前端工程（项目实战）</h4>
+        <div class="lv">团队项目完整走过一遍</div>
+        <div class="pills">
+          <span class="tech">Vue 3 组合式 API</span><span class="tech">TypeScript</span><span class="tech">Pinia / Vue Router</span><span class="tech">Element Plus</span><span class="tech">ECharts</span><span class="tech">Vite 构建优化</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>协作与工程素养</h4>
+        <div class="lv">课程项目 5 人团队组长</div>
+        <div class="pills">
+          <span class="tech">Git 分支协作 / PR</span><span class="tech">单元测试（node:test / JUnit）</span><span class="tech">API 契约先行</span><span class="tech">构建与验证门禁</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 教育 ============ -->
+  <section class="block alt" id="education">
+    <div class="inner">
+      <h2 class="section-title">教育</h2>
+      <div class="edu-card reveal">
+        <div>
+          <div class="school">杭州电子科技大学 · 本科在读</div>
+          <div class="meta">2024 级 · 预计 2028 毕业</div>
+        </div>
+        <div class="meta">《项目实践》课程团队项目获验收通过并完成答辩</div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="contact">
+      <a href="https://github.com/15967146542-spec" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        github.com/15967146542-spec
+      </a>
+      <!-- TODO: 定稿简历时把下一行换成你的真实邮箱并去掉注释
+      <a href="mailto:你的邮箱@example.com">你的邮箱@example.com</a>
+      -->
+    </div>
+    <div class="fine">张宏瑜 © 2026 · 用记事本都写得出来的技术，做跑得起来的东西</div>
+  </footer>
+
+  <div class="lightbox" id="lightbox"><img id="lightbox-img" src="" alt="截图放大查看" /></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
