@@ -1,34 +1,19 @@
-// 张宏瑜作品集 —— 截图灯箱 + 滚动渐入（原生 JS，无依赖）
-
-// ---------- 灯箱 ----------
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = document.getElementById('lightbox-img');
-
-document.querySelectorAll('.shots img').forEach((img) => {
-  img.addEventListener('click', () => {
-    lightboxImg.src = img.dataset.full || img.src;
-    lightbox.classList.add('open');
-  });
-});
-
-lightbox.addEventListener('click', () => lightbox.classList.remove('open'));
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') lightbox.classList.remove('open');
-});
-
-// ---------- 滚动渐入 ----------
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  },
-  { threshold: 0.12 }
-);
-document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+const shot = document.querySelector('#zoom img');
+const modal = document.querySelector('dialog');
+const tabs = document.querySelectorAll('[data-img]');
+for (const tab of tabs) {
+  tab.onclick = () => {
+    for (const item of tabs) item.setAttribute('aria-pressed', String(item === tab));
+    shot.src = 'assets/' + tab.dataset.img + '.webp';
+    shot.alt = tab.textContent;
+  };
+}
+document.querySelector('#zoom').onclick = () => {
+  modal.querySelector('img').src = shot.src;
+  modal.querySelector('img').alt = shot.alt;
+  modal.showModal();
+};
+modal.onclick = () => modal.close();
 
 // OpsHub 浏览器演练
 const steps = [
@@ -51,7 +36,7 @@ function showStage(i) {
   el('advance').textContent = action;
   const ok = i >= 5;
   const chart = el('line').ownerSVGElement;
-  chart.style.color = el('latency').style.color = ok ? '#5eead4' : '#fbbf24';
+  chart.style.color = el('latency').style.color = ok ? '#087452' : '#cd4222';
   el('latency').textContent = ok ? '126 ms' : '842 ms';
   chart.setAttribute('aria-label',el('latency').textContent + '，阈值 500 ms');
   const d = 'M0 94L24 89 38 93 69 87 84 91 105 76 123 30 141 42 159 15 181 26 201 18 220 24 ' +
