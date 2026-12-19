@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>张宏瑜 · Java 后端 | 个人作品集</title>
-  <meta name="description" content="张宏瑜的个人作品集：Java 后端实习求职中。学林街之狼（校园模拟投资与评教平台）、笔记管理系统（Spring Boot + MyBatis + MySQL）等项目。" />
+  <meta name="description" content="张宏瑜的个人作品集：Java 后端实习求职中。OpsHub 通信运维管理平台、学林街之狼（校园模拟投资与评教平台）、笔记管理系统（Spring Boot + MyBatis + MySQL）等项目。" />
   <meta name="theme-color" content="#030712" />
   <meta property="og:title" content="张宏瑜 · Java 后端 | 个人作品集" />
-  <meta property="og:description" content="Java 后端实习求职中 · 两个真实项目：学林街之狼（已上线）与笔记管理系统（开发中）" />
+  <meta property="og:description" content="Java 后端实习求职中 · OpsHub 通信运维管理平台、学林街之狼（已上线）与笔记管理系统（开发中）" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="stylesheet" href="./style.css" />
@@ -32,14 +32,14 @@
     <h1>张宏瑜<span>.</span></h1>
     <p class="sub">
       杭州电子科技大学在读，正在系统学习 Java 后端（Spring Boot / MyBatis / MySQL）。<br />
-      相信「跑起来的代码才算数」——下面是两个可以点开验证的项目。
+      相信「跑起来的代码才算数」——下面是三个可以点开验证的项目。
     </p>
     <div class="cta">
       <a class="btn primary" href="#projects">查看项目 ↓</a>
       <a class="btn ghost" href="https://github.com/15967146542-spec" target="_blank" rel="noopener">GitHub 主页</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>2</b><span>真实项目（1 个已上线）</span></div>
+      <div class="stat"><b>3</b><span>业务项目</span></div>
       <div class="stat"><b>20</b><span>项边界单元测试全绿</span></div>
       <div class="stat"><b>874→21KB</b><span>首屏主包体积优化</span></div>
       <div class="stat"><b>1627</b><span>个标的可在线体验</span></div>
@@ -51,6 +51,40 @@
     <div class="inner">
       <h2 class="section-title">项目</h2>
       <p class="section-desc">每个项目都有可运行、可验证的产物；团队项目注明我的实际分工，个人项目如实标注进度。</p>
+
+      <article class="project" id="opshub">
+        <div class="head">
+          <h3>OpsHub · 通信运维管理平台</h3>
+          <span class="tag">个人项目 · Java 后端</span>
+          <span class="tag gold">交互演示</span>
+        </div>
+        <p class="desc">当同一条告警被两名值班员同时确认，系统应该留下几条记录？OpsHub 将监控告警、资产、工单和变更关联起来，让每次处理都有据可查。</p>
+        <div class="ops">
+          <div class="ops-top"><span>故障处置演练 · 模拟数据</span><button id="restart">重新开始</button></div>
+          <h4>计费网关 · 请求延迟超限</h4>
+          <div class="ops-grid">
+            <div>
+              <svg viewBox="0 0 340 118" role="img" aria-label="延迟超过 500 毫秒阈值">
+                <defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".35"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+                <path d="M0 57H340" stroke="#94a3b8" stroke-dasharray="4 5"/>
+                <text x="0" y="49" fill="#cbd5e1" font-size="13">500 ms</text>
+                <path id="area" fill="url(#fill)"/><path id="line" fill="none" stroke="currentColor" stroke-width="3"/>
+              </svg>
+              <strong id="latency"></strong> · P95 延迟
+            </div>
+            <div aria-live="polite">
+              <b id="phase"></b>
+              <p id="detail"></p>
+              <button class="btn primary" id="advance"></button>
+            </div>
+          </div>
+          <ol id="trail"></ol>
+        </div>
+        <ul class="points">
+          <li>后端使用 Java 17、Spring Boot、Spring Security、MyBatis 和 MySQL。上方演示仅在浏览器内运行。</li>
+          <li>本地 HTTP 与隔离 MySQL 验收中，两名值班员并发发送 <b>20 次确认请求</b>，只新增一条确认历史。模拟历史写入失败后，确认字段和行版本一起回滚。</li>
+        </ul>
+      </article>
 
       <!-- 项目一：学林街之狼 -->
       <article class="project reveal">
